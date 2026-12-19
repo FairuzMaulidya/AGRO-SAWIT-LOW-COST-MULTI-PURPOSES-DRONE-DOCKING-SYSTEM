@@ -1,0 +1,2 @@
+trial,start_x_m,start_y_m,success,elapsed_s,final_x_m,final_y_m,final_z_m,final_xy_error_m,detection_rate_pct,max_xy_error_m,final_phase
+1,-2.0,-1.2,1,8.933,0.0033,0.0021,0.2211,0.00395,62.87,2.3324,LANDED

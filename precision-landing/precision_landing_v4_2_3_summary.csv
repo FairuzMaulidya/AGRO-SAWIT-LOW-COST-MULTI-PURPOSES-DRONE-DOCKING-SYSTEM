@@ -1,0 +1,2 @@
+version,total_trials,successful_trials,success_rate_pct,average_elapsed_s,average_final_xy_error_m,average_detection_rate_pct,failed_trials
+V4.2.3 - 10 AUTOMATIC TRIALS,10,10,100.0,7.196,0.00367,57.04,0

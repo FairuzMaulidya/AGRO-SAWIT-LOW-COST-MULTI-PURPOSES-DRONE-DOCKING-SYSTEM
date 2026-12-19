@@ -1,0 +1,6 @@
+trial,initial_x,initial_y,final_x,final_y,true_error,observed_error,time_seconds,frames,lost_frames,recovery_count,stability,result
+1,120,90,29.19,28.16,40.56,7.17,3.42,90,15,2,30,SUCCESS
+2,-150,100,17.53,26.01,31.37,7.26,3.14,90,15,2,30,SUCCESS
+3,150,-120,27.65,18.01,33.0,8.51,3.68,106,15,2,30,SUCCESS
+4,-180,-150,18.12,18.66,26.01,7.58,3.119,90,15,2,30,SUCCESS
+5,80,-170,25.61,17.98,31.29,7.95,3.831,110,15,2,30,SUCCESS

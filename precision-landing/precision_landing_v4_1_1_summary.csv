@@ -1,0 +1,4 @@
+trial,status,simulation_time_s,final_x_m,final_y_m,final_z_m,final_xy_error_m,max_xy_error_m,aruco_detection_rate_pct,alignment_time_s
+1,TIMEOUT,35.0,-2.0,-1.2,1.5,0.0,0.0,0.0,
+2,TIMEOUT,35.0,1.8,-1.4,1.5,0.0,0.0,0.0,
+3,TIMEOUT,35.0,-1.7,1.3,1.5,0.0,0.0,0.0,

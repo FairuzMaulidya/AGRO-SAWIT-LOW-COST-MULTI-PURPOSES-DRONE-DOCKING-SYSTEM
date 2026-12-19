@@ -1,0 +1,6 @@
+trial,initial_x,initial_y,true_error,observed_error,filtered_error,time_seconds,recovery_count,status
+1,120,90,1.83,5.63,1.97,2.67,2,SUCCESS
+2,-150,100,1.28,3.04,2.0,2.67,2,SUCCESS
+3,150,-120,1.63,4.14,1.35,2.67,2,SUCCESS
+4,-180,-150,1.7,1.44,1.2,2.67,2,SUCCESS
+5,80,-170,1.19,2.73,1.1,2.67,2,SUCCESS

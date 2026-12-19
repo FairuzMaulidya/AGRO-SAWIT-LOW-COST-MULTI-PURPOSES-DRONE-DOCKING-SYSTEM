@@ -1,0 +1,10 @@
+LAPORAN EVALUASI PRECISION LANDING V3.3
+Pengujian simulasi dengan variasi noise Gaussian.
+Total trial selesai: 80 dari 80
+
+Noise 0.0 px: 20/20 sukses; success rate 100.00%; mean true error 1.321 px; mean filtered error 0.751 px; mean time 2.667 s.
+Noise 1.5 px: 20/20 sukses; success rate 100.00%; mean true error 1.533 px; mean filtered error 1.088 px; mean time 2.667 s.
+Noise 3.0 px: 20/20 sukses; success rate 100.00%; mean true error 2.149 px; mean filtered error 1.722 px; mean time 2.667 s.
+Noise 5.0 px: 20/20 sukses; success rate 100.00%; mean true error 2.160 px; mean filtered error 3.534 px; mean time 2.669 s.
+
+Catatan: hasil ini berlaku untuk model simulasi dan skenario yang diuji, bukan validasi penerbangan nyata.

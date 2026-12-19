@@ -1,0 +1,18 @@
+LAPORAN EVALUASI PRECISION LANDING V3.4
+Perbandingan Moving Average, EMA, dan Kalman Filter.
+Trial tersimpan: 240 dari 240
+
+Moving Average | Noise 0.0 px | 20/20 sukses | Success rate 100.00% | Mean true error 1.321 px | Mean filtered error 0.751 px | Mean time 2.667 s
+Moving Average | Noise 1.5 px | 20/20 sukses | Success rate 100.00% | Mean true error 1.523 px | Mean filtered error 1.057 px | Mean time 2.667 s
+Moving Average | Noise 3.0 px | 20/20 sukses | Success rate 100.00% | Mean true error 1.831 px | Mean filtered error 1.838 px | Mean time 2.667 s
+Moving Average | Noise 5.0 px | 20/20 sukses | Success rate 100.00% | Mean true error 2.621 px | Mean filtered error 3.239 px | Mean time 2.667 s
+EMA | Noise 0.0 px | 20/20 sukses | Success rate 100.00% | Mean true error 1.971 px | Mean filtered error 1.537 px | Mean time 2.667 s
+EMA | Noise 1.5 px | 20/20 sukses | Success rate 100.00% | Mean true error 1.583 px | Mean filtered error 1.090 px | Mean time 2.667 s
+EMA | Noise 3.0 px | 20/20 sukses | Success rate 100.00% | Mean true error 1.817 px | Mean filtered error 2.147 px | Mean time 2.667 s
+EMA | Noise 5.0 px | 20/20 sukses | Success rate 100.00% | Mean true error 2.342 px | Mean filtered error 3.445 px | Mean time 2.667 s
+Kalman | Noise 0.0 px | 20/20 sukses | Success rate 100.00% | Mean true error 1.976 px | Mean filtered error 1.494 px | Mean time 2.667 s
+Kalman | Noise 1.5 px | 20/20 sukses | Success rate 100.00% | Mean true error 1.494 px | Mean filtered error 1.080 px | Mean time 2.667 s
+Kalman | Noise 3.0 px | 20/20 sukses | Success rate 100.00% | Mean true error 1.631 px | Mean filtered error 1.404 px | Mean time 2.667 s
+Kalman | Noise 5.0 px | 20/20 sukses | Success rate 100.00% | Mean true error 2.397 px | Mean filtered error 2.251 px | Mean time 2.692 s
+
+Catatan: hasil berlaku untuk model dan skenario simulasi yang diuji, bukan validasi penerbangan nyata.

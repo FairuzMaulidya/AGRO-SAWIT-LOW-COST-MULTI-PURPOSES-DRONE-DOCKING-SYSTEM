@@ -1,0 +1,2 @@
+trial,start_x_m,start_y_m,success,simulation_invalid,elapsed_s,final_x_m,final_y_m,final_z_m,final_xy_error_m,detection_rate_pct,max_xy_error_m,final_phase
+1,-2.0,-1.2,0,0,24.004,-0.0001,0.0034,0.7717,0.00336,88.44,2.3324,VISUAL_ALIGN

@@ -1,0 +1,2 @@
+version,total_trials,successful_trials,success_rate_pct,single_trial_elapsed_s,single_trial_final_xy_error_m,single_trial_detection_rate_pct
+V4.2.1,1,0,0.0,24.004,0.00336,88.44

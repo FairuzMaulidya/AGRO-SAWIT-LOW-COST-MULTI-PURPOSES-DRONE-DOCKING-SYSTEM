@@ -1,0 +1,2 @@
+version,status,simulation_time_s,final_x_m,final_y_m,final_z_m,final_xy_error_m,max_xy_error_m
+V4.0,SUCCESS,9.829,-0.0011,-0.0006,0.2256,0.0012,2.3324

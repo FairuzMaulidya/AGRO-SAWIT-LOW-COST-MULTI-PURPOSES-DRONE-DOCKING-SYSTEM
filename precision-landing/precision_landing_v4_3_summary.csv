@@ -1,0 +1,2 @@
+version,total_trials,successful_trials,success_rate_pct,average_elapsed_s,average_final_xy_error_m,average_detection_rate_pct,failed_trials
+V4.3 - ADVANCED 3D SIMULATION,3,3,100.0,10.071,0.13441,54.14,0
