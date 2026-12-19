@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+*.bak
+*.swp
+.env
+.venv/
+venv/
+*.db
+*.sqlite
+*.sqlite3
+images/
+logs/
+build/
+install/
+log/
+
+# Python cache and temporary files
+__pycache__/
+*.py[cod]
+*.bak
+*.swp
