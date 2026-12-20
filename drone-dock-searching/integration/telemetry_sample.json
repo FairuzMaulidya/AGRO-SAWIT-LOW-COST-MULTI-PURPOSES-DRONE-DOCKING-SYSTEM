@@ -1,0 +1,11 @@
+{
+  "event_id": "550e8400-e29b-41d4-a716-446655440000",
+  "station_id": "DOCK-001",
+  "module": "dock_detection",
+  "data": {
+    "confidence": 0.95,
+    "dock_color": "red",
+    "detection_status": "detected"
+  },
+  "recorded_at": "2026-12-11T10:00:00Z"
+}

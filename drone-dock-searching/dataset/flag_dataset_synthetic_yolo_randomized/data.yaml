@@ -1,0 +1,9 @@
+path: C:/Drone_Dock_Searching/dataset/flag_dataset_synthetic_yolo_randomized
+train: images/train
+val: images/val
+test: images/test
+
+names:
+  0: flag_red
+  1: flag_blue
+  2: flag_yellow
