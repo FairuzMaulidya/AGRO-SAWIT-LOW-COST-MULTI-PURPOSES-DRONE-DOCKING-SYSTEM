@@ -1,4 +1,5 @@
-﻿# Python
+
+# Python
 __pycache__/
 *.py[cod]
 *.pyo
@@ -14,12 +15,15 @@ env/
 db.sqlite3
 *.sqlite3
 
-# Database backups
-
-# Node
+# Node.js
 node_modules/
 dist/
 .vite/
+
+# ROS 2
+build/
+install/
+log/
 
 # IDE
 .vscode/
